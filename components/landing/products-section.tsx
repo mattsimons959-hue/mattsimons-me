@@ -23,6 +23,7 @@ const products = [
     ],
     color: "#1a4d5c",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-04-16%20at%2009.20.18-980tebfJZboZS4B9DUBf43R4RuHMGf.png",
+    link: "https://www.aisafecyber.app/",
   },
   {
     id: "ai-armory-defense",
@@ -41,6 +42,7 @@ const products = [
     ],
     color: "#1a1a1a",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-04-16%20at%2009.19.20.png-1T0t0zHk93tu60S7f8QSfbDIIVNN6S.jpeg",
+    link: "https://www.armourydefense.com/",
   },
   {
     id: "ai-stranger-danger",
@@ -125,13 +127,26 @@ function ProductCard({ product, index }: { product: typeof products[0]; index: n
           </ul>
 
           <div>
-            <Button
-              variant="outline"
-              className="rounded-full border-foreground/20 hover:bg-foreground/5 group/btn"
-            >
-              Learn more
-              <ArrowUpRight className="w-4 h-4 ml-2 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
-            </Button>
+            {product.link ? (
+              <Button
+                variant="outline"
+                className="rounded-full border-foreground/20 hover:bg-foreground/5 group/btn"
+                asChild
+              >
+                <a href={product.link} target="_blank" rel="noopener noreferrer">
+                  Visit website
+                  <ArrowUpRight className="w-4 h-4 ml-2 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
+                </a>
+              </Button>
+            ) : (
+              <Button
+                variant="outline"
+                className="rounded-full border-foreground/20 hover:bg-foreground/5 cursor-default opacity-60"
+                disabled
+              >
+                Coming soon
+              </Button>
+            )}
           </div>
         </div>
 
