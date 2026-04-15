@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Mail, Linkedin } from "lucide-react";
-import { AnimatedTetrahedron } from "./animated-tetrahedron";
+import { AnimatedCube } from "./animated-cube";
 
 export function CtaSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -104,7 +104,7 @@ export function CtaSection() {
 
               {/* Right animation */}
               <div className="hidden lg:flex items-center justify-center w-[500px] h-[500px] -mr-16">
-                <AnimatedTetrahedron />
+                <AnimatedCube />
               </div>
             </div>
           </div>
