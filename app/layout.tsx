@@ -21,8 +21,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Matt Simons | Cyber Security Doctoral Analyst & AI Founder',
-  description: 'Matt Simons is a Cyber Security Doctoral Analyst and AI Founder specializing in human-centric AI security solutions. Creator of AI Safe Cyber, AI Armory Defense, and AI Stranger Danger.',
+  title: 'Matt Simons | Cyber Security Doctoral Candidate & AI Founder',
+  description: 'Matt Simons is a Cyber Security Doctoral Candidate and AI Founder specializing in human-centric AI security solutions. Creator of AI Safe Cyber, AI Armory Defense, and AI for Carers.',
   generator: 'v0.app',
 }
 

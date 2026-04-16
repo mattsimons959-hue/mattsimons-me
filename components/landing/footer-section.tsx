@@ -7,7 +7,7 @@ const footerLinks = {
   Portfolio: [
     { name: "AI Safe Cyber", href: "#products" },
     { name: "AI Armory Defense", href: "#products" },
-    { name: "AI Stranger Danger", href: "#products" },
+    { name: "AI for Carers", href: "#products" },
   ],
   About: [
     { name: "Background", href: "#about" },
@@ -45,7 +45,7 @@ export function FooterSection() {
               </a>
 
               <p className="text-muted-foreground leading-relaxed mb-4 max-w-xs">
-                Cyber Security Doctoral Analyst | AI Founder & Asset Owner
+                Cyber Security Doctoral Candidate | AI Founder & Asset Owner
               </p>
               
               <p className="text-sm text-muted-foreground leading-relaxed mb-8 max-w-xs">
