@@ -64,7 +64,7 @@ export function HeroSection() {
         >
           <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground">
             <span className="w-8 h-px bg-foreground/30" />
-            Cyber Security Doctoral Analyst | AI Founder
+            Cyber Security Doctoral Candidate | AI Founder
           </span>
         </div>
         

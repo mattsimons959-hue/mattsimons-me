@@ -47,7 +47,7 @@ const products = [
   {
     id: "ai-stranger-danger",
     number: "03",
-    name: "AI Stranger Danger",
+    name: "AI for Carers",
     tagline: "Protecting the vulnerable.",
     description:
       "Assisting NDIS care workers to guide the elderly and vulnerable in online scams, keeping them safe from digital threats with compassionate AI-enabled support.",

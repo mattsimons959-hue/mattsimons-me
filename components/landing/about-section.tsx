@@ -75,7 +75,7 @@ export function AboutSection() {
               }`}
             >
               <p className="text-lg lg:text-xl text-muted-foreground leading-relaxed">
-                Matt Simons is a Cyber Security Doctoral Analyst with advanced academic and applied 
+                Matt Simons is a Cyber Security Doctoral Candidate with advanced academic and applied 
                 expertise in artificial intelligence and cyber defence. His doctoral research focuses 
                 on the integration of AI within security and defence environments, with a strong 
                 emphasis on human-centric and adaptive systems.
