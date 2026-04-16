@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Mail, Linkedin } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { AnimatedCube } from "./animated-cube";
 
 export function CtaSection() {
@@ -68,23 +68,13 @@ export function CtaSection() {
                     className="bg-foreground hover:bg-foreground/90 text-background px-8 h-14 text-base rounded-full group"
                     asChild
                   >
-                    <a href="mailto:contact@mattsimons.ai">
+                    <a href="mailto:mattsimons959@gmail.com">
                       <Mail className="w-4 h-4 mr-2" />
                       Send an email
                       <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
                     </a>
                   </Button>
-                  <Button
-                    size="lg"
-                    variant="outline"
-                    className="h-14 px-8 text-base rounded-full border-foreground/20 hover:bg-foreground/5"
-                    asChild
-                  >
-                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-                      <Linkedin className="w-4 h-4 mr-2" />
-                      Connect on LinkedIn
-                    </a>
-                  </Button>
+                  
                 </div>
 
                 <div className="mt-12 pt-8 border-t border-foreground/10">

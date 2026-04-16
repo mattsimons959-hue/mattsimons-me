@@ -15,15 +15,13 @@ const footerLinks = {
     { name: "Credentials", href: "#about" },
   ],
   Connect: [
-    { name: "Email", href: "mailto:contact@mattsimons.ai" },
-    { name: "LinkedIn", href: "https://linkedin.com" },
+    { name: "Email", href: "mailto:mattsimons959@gmail.com" },
     { name: "Contact", href: "#contact" },
   ],
 };
 
 const socialLinks = [
-  { name: "LinkedIn", href: "https://linkedin.com" },
-  { name: "Email", href: "mailto:contact@mattsimons.ai" },
+  { name: "Email", href: "mailto:mattsimons959@gmail.com" },
 ];
 
 export function FooterSection() {
