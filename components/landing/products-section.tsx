@@ -60,6 +60,8 @@ const products = [
       "AI-enabled care solutions",
     ],
     color: "#4a6741",
+    image: "/ai-carer-hero.png",
+    link: "https://www.ai-carer.com/",
   },
 ];
 
