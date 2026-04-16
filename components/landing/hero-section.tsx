@@ -94,7 +94,7 @@ export function HeroSection() {
                     </span>
                   ))}
                 </span>
-                <span className="absolute -bottom-2 left-0 right-0 h-3 bg-[#1a4d5c]/20" />
+                <span className="absolute -bottom-2 left-0 right-0 h-3 bg-primary/40" />
               </span>
             </span>
           </h1>
