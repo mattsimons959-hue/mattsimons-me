@@ -1,5 +1,6 @@
 "use client";
 
+import { MattSimonsLogoMark } from "@/components/brand/matt-simons-logo-mark";
 import { ArrowUpRight } from "lucide-react";
 import { AnimatedWave } from "./animated-wave";
 
@@ -38,8 +39,9 @@ export function FooterSection() {
           <div className="grid grid-cols-2 md:grid-cols-5 gap-12 lg:gap-8">
             {/* Brand Column */}
             <div className="col-span-2">
-              <a href="#" className="inline-flex items-center gap-2 mb-6">
-                <span className="text-2xl font-display">Matt Simons</span>
+              <a href="#" className="inline-flex items-center gap-3 mb-6">
+                <MattSimonsLogoMark className="w-8 h-8 text-primary shrink-0" />
+                <span className="text-2xl font-display tracking-tight">Matt Simons</span>
               </a>
 
               <p className="text-muted-foreground leading-relaxed mb-4 max-w-xs">
