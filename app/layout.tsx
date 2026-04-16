@@ -2,6 +2,12 @@ import React from "react"
 import type { Metadata } from 'next'
 import { Instrument_Sans, Instrument_Serif, JetBrains_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import {
+  SITE_DESCRIPTION,
+  SITE_TITLE,
+  buildOpenGraphTwitter,
+  getMetadataBase,
+} from '@/lib/site-metadata'
 import './globals.css'
 
 const instrumentSans = Instrument_Sans({ 
@@ -20,10 +26,17 @@ const jetbrainsMono = JetBrains_Mono({
   variable: '--font-jetbrains'
 });
 
+const metadataBase = getMetadataBase()
+
 export const metadata: Metadata = {
-  title: 'Matt Simons | Cyber Security Doctoral Candidate & AI Founder',
-  description: 'Matt Simons is a Cyber Security Doctoral Candidate and AI Founder specializing in human-centric AI security solutions. Creator of AI Safe Cyber, AI Armory Defense, and AI for Carers.',
+  metadataBase,
+  title: {
+    default: SITE_TITLE,
+    template: '%s | Matt Simons',
+  },
+  description: SITE_DESCRIPTION,
   generator: 'v0.app',
+  ...buildOpenGraphTwitter(metadataBase),
 }
 
 export default function RootLayout({
