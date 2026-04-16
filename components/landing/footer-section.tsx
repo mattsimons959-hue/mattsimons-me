@@ -93,7 +93,7 @@ export function FooterSection() {
           </p>
 
           <div className="flex items-center gap-6 text-sm text-muted-foreground">
-            <span>MBA (Bond) | PhD Candidate (USQ)</span>
+            <span>MBA (Bond) | DBA Candidate (USQ)</span>
           </div>
         </div>
       </div>
