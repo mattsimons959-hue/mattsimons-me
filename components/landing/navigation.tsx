@@ -43,7 +43,21 @@ export function Navigation() {
           }`}
         >
           {/* Logo */}
-          <a href="#" className="flex items-center gap-2 group">
+          <a href="#" className="flex items-center gap-3 group">
+            <svg 
+              xmlns="http://www.w3.org/2000/svg" 
+              viewBox="0 0 24 24" 
+              fill="none" 
+              stroke="currentColor" 
+              strokeWidth="2" 
+              strokeLinecap="round" 
+              strokeLinejoin="round" 
+              className={`text-primary transition-all duration-500 ${isScrolled ? "w-6 h-6" : "w-8 h-8"}`}
+            >
+              <rect width="18" height="18" x="3" y="3" rx="2"/>
+              <path d="M8 8h8v8"/>
+              <path d="m8 16 8-8"/>
+            </svg>
             <span className={`font-display tracking-tight transition-all duration-500 ${isScrolled ? "text-xl" : "text-2xl"}`}>Matt Simons</span>
           </a>
 
