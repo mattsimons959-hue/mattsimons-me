@@ -131,6 +131,34 @@ export function AboutSection() {
           </div>
         </div>
 
+        {/* Founder commitment */}
+        <div
+          className={`mb-16 lg:mb-24 transition-all duration-700 delay-500 ${
+            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+          }`}
+        >
+          <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground mb-6">
+            <span className="w-8 h-px bg-foreground/30" />
+            Founder commitment
+          </span>
+          <h3 className="text-3xl lg:text-4xl font-display tracking-tight mb-4 max-w-3xl">
+            Ongoing service for purchasers of our AI
+          </h3>
+          <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl mb-10">
+            This applies to buyers of Matt’s proprietary AI platforms: the relationship does not end at go-live.
+          </p>
+          <blockquote className="border-l-2 border-foreground/25 pl-6 lg:pl-10 py-1 max-w-3xl">
+            <p className="text-lg lg:text-xl leading-relaxed text-foreground/90">
+              As founder, I will provide ongoing services to purchasers. That includes continuous updates
+              to the AI library—so you always benefit from the latest advancements and improvements we ship
+              into the field.
+            </p>
+            <footer className="mt-6 text-sm font-mono text-muted-foreground">
+              — Matt Simons, Founder
+            </footer>
+          </blockquote>
+        </div>
+
         {/* Credentials Grid */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {credentials.map((credential, index) => {
