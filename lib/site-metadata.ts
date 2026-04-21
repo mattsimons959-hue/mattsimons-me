@@ -13,7 +13,7 @@ export function getMetadataBase(): URL {
   const raw =
     process.env.NEXT_PUBLIC_SITE_URL ||
     (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : null) ||
-    "http://localhost:3000"
+    "https://mattsimons.me"
   const trimmed = raw.replace(/\/$/, "")
   return new URL(trimmed)
 }
@@ -21,6 +21,7 @@ export function getMetadataBase(): URL {
 export function buildOpenGraphTwitter(
   base: URL
 ): Pick<Metadata, "openGraph" | "twitter"> {
+  const ogImageUrl = new URL("/opengraph-image", base).toString()
   return {
     openGraph: {
       title: SITE_TITLE,
@@ -29,11 +30,20 @@ export function buildOpenGraphTwitter(
       siteName: SITE_NAME,
       locale: "en_US",
       type: "website",
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: SITE_TITLE,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: SITE_TITLE,
       description: SITE_DESCRIPTION,
+      images: [ogImageUrl],
     },
   }
 }
