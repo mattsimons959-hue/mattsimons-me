@@ -21,7 +21,7 @@ export function getMetadataBase(): URL {
 export function buildOpenGraphTwitter(
   base: URL
 ): Pick<Metadata, "openGraph" | "twitter"> {
-  const ogImageUrl = new URL("/opengraph-image", base).toString()
+  const ogImageUrl = new URL("/og-preview.png", base).toString()
   return {
     openGraph: {
       title: SITE_TITLE,
