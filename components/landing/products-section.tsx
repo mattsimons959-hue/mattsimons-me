@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowUpRight, Shield, Target, Heart } from "lucide-react";
+import { ArrowUpRight, Shield, Target } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
@@ -43,25 +43,6 @@ const products = [
     color: "#1a1a1a",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-04-16%20at%2009.19.20.png-1T0t0zHk93tu60S7f8QSfbDIIVNN6S.jpeg",
     link: "https://www.armourydefense.com/",
-  },
-  {
-    id: "ai-stranger-danger",
-    number: "03",
-    name: "AI for Carers",
-    tagline: "Protecting the vulnerable.",
-    description:
-      "Assisting NDIS care workers to guide the elderly and vulnerable in online scams, keeping them safe from digital threats with compassionate AI-enabled support.",
-    icon: Heart,
-    audience: "NDIS & Care Providers",
-    features: [
-      "NDIS care worker support",
-      "Elderly protection focus",
-      "Vulnerable population safety",
-      "AI-enabled care solutions",
-    ],
-    color: "#4a6741",
-    image: "/ai-carer-hero.png",
-    link: "https://www.ai-carer.com/",
   },
 ];
 
@@ -219,7 +200,7 @@ export function ProductsSection() {
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
               }`}
             >
-              Three platforms.
+              Two platforms.
               <br />
               <span className="text-muted-foreground">One mission.</span>
             </h2>
@@ -229,9 +210,9 @@ export function ProductsSection() {
               }`}
             >
               <p className="text-lg lg:text-xl text-muted-foreground leading-relaxed">
-                Proprietary AI assets spanning critical domains including cyber security, 
-                defensive AI systems, and AI-enabled care solutions. Designed with commercial 
-                scalability, operational resilience, and real-world deployment in mind.
+                Proprietary AI assets spanning cyber security and defensive AI systems for
+                human-vector testing. Designed with commercial scalability, operational resilience,
+                and real-world deployment in mind.
               </p>
             </div>
           </div>

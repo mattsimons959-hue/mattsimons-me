@@ -8,7 +8,6 @@ const footerLinks = {
   Portfolio: [
     { name: "AI Safe Cyber", href: "#products" },
     { name: "AI Armory Defense", href: "#products" },
-    { name: "AI for Carers", href: "#products" },
   ],
   About: [
     { name: "Background", href: "#about" },

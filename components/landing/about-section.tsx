@@ -109,9 +109,9 @@ export function AboutSection() {
                 Asset Portfolio
               </h3>
               <p className="text-lg leading-relaxed">
-                Owner and developer of three proprietary AI assets spanning cyber security, 
-                defensive AI systems, and AI-enabled care solutions designed for commercial 
-                scalability and operational resilience.
+                Owner and developer of two proprietary AI assets spanning cyber security and
+                defensive AI systems, designed for commercial scalability and operational
+                resilience.
               </p>
             </div>
             <div

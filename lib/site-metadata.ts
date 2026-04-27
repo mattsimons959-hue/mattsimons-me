@@ -6,7 +6,7 @@ export const SITE_TITLE =
   "Matt Simons | Cyber Security Doctoral Candidate & AI Founder"
 
 export const SITE_DESCRIPTION =
-  "Matt Simons is a Cyber Security Doctoral Candidate and AI Founder specializing in human-centric AI security solutions. Creator of AI Safe Cyber, AI Armory Defense, and AI for Carers."
+  "Matt Simons is a Cyber Security Doctoral Candidate and AI Founder specializing in human-centric AI security solutions. Creator of AI Safe Cyber and AI Armory Defense."
 
 /** Resolves absolute URLs for OG/Twitter; set `NEXT_PUBLIC_SITE_URL` in production. */
 export function getMetadataBase(): URL {
