@@ -152,7 +152,7 @@ export function HeroSection() {
               {[
                 { value: "MBA", label: "Bond University", company: "ACADEMIC" },
                 { value: "DBA", label: "Candidate", company: "USQ" },
-                { value: "3", label: "AI Products", company: "PORTFOLIO" },
+                { value: "2", label: "AI Products", company: "PORTFOLIO" },
                 { value: "AI", label: "Security Focus", company: "RESEARCH" },
               ].map((stat) => (
                 <div key={`${stat.company}-${i}`} className="flex items-baseline gap-4">
